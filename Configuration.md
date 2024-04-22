@@ -1,7 +1,3 @@
-I apologize for misunderstanding your request earlier. Below is a sample configuration page for the Rhody Radar App GitHub Wiki.
-
----
-
 # Rhody Radar App Configuration Guide
 
 ## Table of Contents
