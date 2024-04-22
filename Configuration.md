@@ -14,7 +14,7 @@
 ## Introduction
 This guide provides step-by-step instructions for configuring the Rhody Radar App on various platforms.
 
-![Rhody Radar Logo](docs/assets/images/rhody-radar-transparent.png)
+![Rhody Radar Logo](305-SOFT-Group-19/docs/assets/images/rhody-radar-transparent.png)
 
 ---
 
