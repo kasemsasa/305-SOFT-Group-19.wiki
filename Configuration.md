@@ -14,8 +14,6 @@
 ## Introduction
 This guide provides step-by-step instructions for configuring the Rhody Radar App on various platforms.
 
-![Rhody Radar Logo](https://github.com/kasemsasa/305-SOFT-Group-19/blob/f692b8688bd26327d8486845cca60d2ff9c6a96c/docs/assets/images/rhody-radar-transparent.png)
-
 ---
 
 ## Prerequisites
@@ -64,7 +62,7 @@ const firebaseConfig = {
 ## Usage
 - Open the Rhody Radar App on your device.
 - Log in with your credentials.
-- Explore the dashboard, events, and clubs.
+- Explore the upcoming events, clubs, and following page.
 
 ![Usage](images/usage.png)
 
