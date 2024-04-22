@@ -18,7 +18,7 @@ I apologize for misunderstanding your request earlier. Below is a sample configu
 ## Introduction
 This guide provides step-by-step instructions for configuring the Rhody Radar App on various platforms.
 
-![Rhody Radar Logo](images/logo.png)
+![Rhody Radar Logo](docs/assets/images/rhody-radar-transparent.png)
 
 ---
 
@@ -88,8 +88,4 @@ const firebaseConfig = {
 ## Contact
 For any inquiries or more information, please open an issue on this repository or contact us directly.
 
-![Contact](images/contact.png)
-
 ---
-
-Feel free to customize this configuration guide according to your specific needs and requirements.
