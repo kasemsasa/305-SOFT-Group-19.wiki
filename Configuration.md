@@ -68,8 +68,6 @@ const firebaseConfig = {
 - Log in with your credentials.
 - Explore the upcoming events, clubs, and following page.
 
-![Usage](images/usage.png)
-
 ---
 
 ## Troubleshooting
