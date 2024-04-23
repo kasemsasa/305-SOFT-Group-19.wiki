@@ -38,9 +38,8 @@ This guide provides step-by-step instructions for configuring the Rhody Radar Ap
 ### Firebase Configuration
 1. Create a new Firebase project.
 2. Set up Firebase Authentication.
-3. Locate API key and database URL in settings of project.
+3. Locate API key and database URL in settings of project. ↙️
 
-**Here**
 ```javascript
 // Firebase Configuration
 const firebaseConfig = {
