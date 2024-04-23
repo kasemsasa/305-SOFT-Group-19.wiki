@@ -36,10 +36,11 @@ This guide provides step-by-step instructions for configuring the Rhody Radar Ap
 
 ## Configuration
 ### Thunkable Configuration
-1. Create a new project in Thunkable.     ![new project](https://github.com/kasemsasa/305-SOFT-Group-19/blob/5c38193a80d5b8861c835ff973938dfae9d8292d/docs/assets/images/Create-New)
+1. Create a new project in Thunkable.     
+<br>![new project](https://github.com/kasemsasa/305-SOFT-Group-19/blob/5c38193a80d5b8861c835ff973938dfae9d8292d/docs/assets/images/Create-New)
 2. Import the Rhody Radar project files.
 3. Configure the app settings, including API keys and permissions.     
-![firebase settings](https://github.com/kasemsasa/305-SOFT-Group-19/blob/a465d135ce49f835486c5254c2055b6abf98fcfe/docs/assets/images/firebase-settings.png)
+<br>![firebase settings](https://github.com/kasemsasa/305-SOFT-Group-19/blob/a465d135ce49f835486c5254c2055b6abf98fcfe/docs/assets/images/firebase-settings.png)
 
 ### Firebase Configuration
 1. Create a new Firebase project.
