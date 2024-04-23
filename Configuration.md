@@ -33,31 +33,34 @@ This guide provides step-by-step instructions for configuring the Rhody Radar Ap
 2. Follow the on-screen instructions to install the web app.
 
 ---
-
 ## Configuration
+
+### Firebase Configuration
+1. Create a new Firebase project.
+2. Set up Firebase Authentication.
+3. Locate API key and database URL in settings of project.
+
+**Here**
+```javascript
+// Firebase Configuration
+const firebaseConfig = {
+  **apiKey: "AIzaSyCBeXE8a5u3NHhqjb8O2ZvlVEMvrIkS5ko",**
+  authDomain: "soft-group-19.firebaseapp.com",
+  **databaseURL: "https://soft-group-19-default-rtdb.firebaseio.com",**
+  projectId: "soft-group-19",
+  storageBucket: "soft-group-19.appspot.com",
+  messagingSenderId: "665883261095",
+  appId: "1:665883261095:web:8e4434bd815e1feef64382",
+  measurementId: "G-V2G64M9FGN"
+};
+```
+
 ### Thunkable Configuration
 1. Create a new project in Thunkable.     
 <br>![new project](https://github.com/kasemsasa/305-SOFT-Group-19/blob/5c38193a80d5b8861c835ff973938dfae9d8292d/docs/assets/images/Create-New)<br>
 2. Import the Rhody Radar project files.
 3. Configure the app settings, including API keys and permissions.     
 <br>![firebase settings](https://github.com/kasemsasa/305-SOFT-Group-19/blob/a465d135ce49f835486c5254c2055b6abf98fcfe/docs/assets/images/firebase-settings.png)<br>
-
-### Firebase Configuration
-1. Create a new Firebase project.
-2. Set up Firebase Authentication, Firestore, and Firebase Cloud Messaging.
-3. Update the Firebase configuration in the app code.
-
-```javascript
-// Firebase Configuration
-const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_AUTH_DOMAIN",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_STORAGE_BUCKET",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId: "YOUR_APP_ID"
-};
-```
 
 ---
 
