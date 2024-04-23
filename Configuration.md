@@ -16,7 +16,8 @@ This guide provides step-by-step instructions for installing and using the Rhody
 ---
 
 ## Prerequisites
-- None
+- Android device (for the APK installation)
+- Web-accessible device (for the web app)
 
 ---
 
