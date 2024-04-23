@@ -22,43 +22,47 @@ The Rhody Radar App backend is built using Firebase Realtime Database, providing
 
 ## Data Structure
 ### Clubs
-- club_id
+- id
 - name
 - description
-- category
+- city
+- state
+- zip_code
+- street1
+- street2
+- email
 - image_url
-- contact_email
-- social_media_links
+- external_website
+- instagram_url
 
 ### Events
-- event_id
-- name
-- description
-- date
-- time
-- location
-- club_id
+- id
 - image_url
+- name
+- organization_id
+- start_time
+- tags
+- address
+- address_name
 
 ### Users
 - user_id
-- username
 - email
-- password (hashed)
-- profile_picture_url
-- following_clubs
-- attended_events
+- followed_clubs
+- followed_events
+- log_in_count
+- preferences
+- weekly_session_duration
 
 ---
 
 ## Global Metrics
 The backend tracks the following global metrics to monitor app usage and performance:
 
-- Total number of active users
-- Number of new club registrations
-- Number of new event registrations
-- Most followed clubs
-- Most attended events
+- CTR (Click-Through Rate) Final
+- CTR (Click-Through Rate) Start
+- NPS (Net Promoter Score) Rating
+- NPS (Net Promoter Score) Feedback
 
 ---
 
