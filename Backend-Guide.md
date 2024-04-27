@@ -72,22 +72,7 @@ Firebase Realtime Database security rules are configured to ensure data integrit
 ```json
 {
   "rules": {
-    ".read": "auth != null",
-    ".write": "auth != null",
-    "clubs": {
-      "$club_id": {
-        ".validate": "newData.hasChildren(['name', 'description', 'category'])"
-      }
-    },
-    "events": {
-      "$event_id": {
-        ".validate": "newData.hasChildren(['name', 'description', 'date'])"
-      }
-    },
-    "users": {
-      "$user_id": {
-        ".validate": "newData.hasChildren(['username', 'email'])"
-      }
-    }
+    ".read": "true",
+    ".write": "true"
   }
 }
