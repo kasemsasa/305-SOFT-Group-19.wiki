@@ -70,7 +70,7 @@ The backend tracks the following global metrics to monitor app usage and perform
 ## Data Ingestion
 To ensure that the club and event information in the Rhody Radar App is up-to-date, we use a daily web scraper Python script run through GitHub Actions. This script scrapes data from campus club/org and event websites and stores it in our Firebase Realtime Database. The GitHub Actions workflow is scheduled to run daily, ensuring that our database is regularly updated with the latest information.
 
-For more technical details about the web scraper script and GitHub Actions workflow, please refer to our [GitHub repository](https://github.com/your-repository).
+For more technical details about the web scraper script and GitHub Actions workflow, please refer to our [GitHub repository](https://github.com/kasemsasa/305-SOFT-Group-19).
 
 ---
 
