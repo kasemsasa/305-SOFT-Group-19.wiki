@@ -106,7 +106,7 @@ Recipients of the message can click on the link to access our working Rhody Rada
 
 - **Reset Password**: Users can initiate the password reset process by clicking this button. It provides a convenient way to update their password securely.
 - **Sign Out**: Clicking this button logs the user out of their account, providing a quick way to end their session.
-- **Reset Student Events**: This button allows users to reset their student events, effectively deleting all followed events associated with student-related activities.
+- **Reset Student Events**: This button allows users to reset their student events, effectively deleting all user-followed events.
 - **Reset Orgs**: Similar to resetting student events, this button deletes all followed organizations, clearing the user's list of followed clubs and organizations.
 
 ### Navigation:
