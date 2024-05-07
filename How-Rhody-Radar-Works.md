@@ -22,6 +22,8 @@
 
 <img src="https://github.com/kasemsasa/305-SOFT-Group-19/raw/8c64f5137789a56738ad63bc77f1427533aba0b7/docs/assets/images/Screenshot%202024-05-01%20155636.png" alt="Sign up/in image" width="300" height="500">
 
+---
+
 ## Upcoming Events Screen
 
 - The first screenshot showcases all the current upcoming events listed.
@@ -38,8 +40,27 @@ Upon clicking an event on the data viewer grid, it opens up a detailed view of t
 
 <img src="https://github.com/kasemsasa/305-SOFT-Group-19/raw/8c64f5137789a56738ad63bc77f1427533aba0b7/docs/assets/images/Screenshot%202024-05-01%20162704.png" alt="Create Screenshot 2024-05-01 162704.png" width="300" height="500">
 
+---
+
+## Clubs & Orgs Screen
+
+- The first screenshot showcases all the current campus clubs and organizations.
+- Each club or organization entry includes the title, image, and a portion of the description.
+- Users can quickly scan through the list to see what clubs and organizations are offered on campus.
+
+Upon clicking a club or organization on the data viewer grid, it opens up a detailed view of the information:
+- The detailed view provides comprehensive information about the selected club or organization.
+- It includes the title, picture, location, in-depth description, and external links to the club/org's social media and website, if available.
+- Users have the option to email organization executives directly from the detailed view, allowing them to inquire and learn more about interested organizations.
+- Additionally, users can follow the club or organization, enabling them to receive updates and notifications.
+
+<img src="https://github.com/kasemsasa/305-SOFT-Group-19/blob/a5232f2469075445cf1324d7776679bb0b710978/docs/assets/images/clubs%20and%20orgs%20screenshot.png" alt="clubscreen" width="300" height="500">
+
+<img src="https://github.com/kasemsasa/305-SOFT-Group-19/blob/a5232f2469075445cf1324d7776679bb0b710978/docs/assets/images/clubs%20and%20orgs%20detailed%20view%20screenshot.png" alt="clubscreen detailed view" width="300" height="500">
 
 ---
+
+
 <img src="https://github.com/kasemsasa/305-SOFT-Group-19/raw/8c64f5137789a56738ad63bc77f1427533aba0b7/docs/assets/images/Screenshot%202024-05-05%20203112.png" alt="Create Screenshot 2024-05-05 203112.png" width="300" height="500">
 
 <img src="https://github.com/kasemsasa/305-SOFT-Group-19/raw/8c64f5137789a56738ad63bc77f1427533aba0b7/docs/assets/images/Screenshot%202024-05-05%20204339.png" alt="Create Screenshot 2024-05-05 204339.png" width="300" height="500">
