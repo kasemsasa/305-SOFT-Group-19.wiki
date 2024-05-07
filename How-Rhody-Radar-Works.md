@@ -23,10 +23,24 @@
 
 <img src="https://github.com/kasemsasa/305-SOFT-Group-19/raw/8c64f5137789a56738ad63bc77f1427533aba0b7/docs/assets/images/Screenshot%202024-05-01%20155636.png" alt="Sign up/in image" width="300" height="500">
 
+## Upcoming Events Screen
+
+- The first screenshot showcases all the current upcoming events listed.
+- Each event entry includes the title, image, and a portion of the description.
+- Users can quickly scan through the list to see what events are upcoming.
+
+Upon clicking an event on the data viewer grid, it opens up a detailed view of the event information:
+- The detailed view displays comprehensive information about the selected event.
+- It includes the event title, picture, location, in-depth description, start and end times.
+- Additionally, there might be a benefits list showcasing the advantages of attending the event (if applicable).
+- Users have the option to follow the event, enabling them to receive updates and notifications about it.
+
 <img src="https://github.com/kasemsasa/305-SOFT-Group-19/raw/8c64f5137789a56738ad63bc77f1427533aba0b7/docs/assets/images/Screenshot%202024-05-01%20161342.png" alt="Add events image" width="300" height="500">
 
 <img src="https://github.com/kasemsasa/305-SOFT-Group-19/raw/8c64f5137789a56738ad63bc77f1427533aba0b7/docs/assets/images/Screenshot%202024-05-01%20162704.png" alt="Create Screenshot 2024-05-01 162704.png" width="300" height="500">
 
+
+---
 <img src="https://github.com/kasemsasa/305-SOFT-Group-19/raw/8c64f5137789a56738ad63bc77f1427533aba0b7/docs/assets/images/Screenshot%202024-05-05%20203112.png" alt="Create Screenshot 2024-05-05 203112.png" width="300" height="500">
 
 <img src="https://github.com/kasemsasa/305-SOFT-Group-19/raw/8c64f5137789a56738ad63bc77f1427533aba0b7/docs/assets/images/Screenshot%202024-05-05%20204339.png" alt="Create Screenshot 2024-05-05 204339.png" width="300" height="500">
