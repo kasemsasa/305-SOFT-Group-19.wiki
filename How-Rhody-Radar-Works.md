@@ -1,4 +1,25 @@
+## Welcome Screen
+
+- The Welcome Screen serves as the initial landing page, welcoming users to the application.
+- It typically includes branding elements and navigation options to guide users further.
+- This screen sets the tone for the application and invites users to proceed.
+
 <img src="https://github.com/kasemsasa/305-SOFT-Group-19/raw/8c64f5137789a56738ad63bc77f1427533aba0b7/docs/assets/images/Screenshot%202024-04-25%20084907.png" alt="Create Screenshot 2024-04-25 084907.png" width="300" height="500">
+
+
+## Sign Up/In Screen
+- The Sign Up/In Screen handles user authentication processes.
+- It features fields for users to input credentials (email and password) for account creation or login.
+- It consists of two main sections: sign up for new users and sign in for existing users.
+- Users can choose to sign up for a new account or sign in to an existing one.
+- **Saving login credentials locally on the device for future use**:
+  - Securely stores user credentials on the device after successful authentication.
+  
+## Integration with Firebase for Authentication
+- Firebase Authentication manages user authentication, including account creation, sign-in, and password management.
+- It validates credentials and authenticates users during sign-up and sign-in processes.
+- Provides features such as email verification, password reset, and integration with other Firebase services.
+- Ensures secure management and authentication of user account information and email addresses.
 
 <img src="https://github.com/kasemsasa/305-SOFT-Group-19/raw/8c64f5137789a56738ad63bc77f1427533aba0b7/docs/assets/images/Screenshot%202024-05-01%20155636.png" alt="Sign up/in image" width="300" height="500">
 
