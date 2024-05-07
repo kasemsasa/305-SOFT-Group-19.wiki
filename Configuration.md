@@ -27,7 +27,7 @@ This guide provides step-by-step instructions for installing and using the Rhody
 2. Open the APK file and follow the installation instructions.
 
 ### Web
-1. Visit the official Rhody Radar website.
+1. Visit the official [Rhody Radar website](https://kasemsasa.github.io/305-SOFT-Group-19/).
 2. Follow the on-screen instructions to install the web app.
 
 ---
