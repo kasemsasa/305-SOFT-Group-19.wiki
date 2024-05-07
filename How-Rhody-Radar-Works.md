@@ -77,12 +77,10 @@ Upon clicking a club or organization on the data viewer grid, it opens up a deta
 - Unlike the upcoming event screen, the detailed view on this screen includes an unfollow button. This button allows users to stop following the event if they no longer wish to receive updates.
 - The detailed view also includes a share button, which enables users to share event information with their friends. The share text includes the event's title, start time, and a link to the event page on our website.
 
-*Sample Share Text*: 
-"Hey! Check out Senior Send-Off Banquet!
-When: 2024-05-14 18:00:00.
-You can go here for more information: https://kasemsasa.github.io/305-SOFT-Group-19/
-
 Recipients of the message can click on the link to access our working Rhody Radar web application on our repo page.
+
+#### Sample Share Text:  
+<be>*"Hey! Check out Senior Send-Off Banquet!<br>When: 2024-05-14 18:00:00.<br>You can go here for more information: https://kasemsasa.github.io/305-SOFT-Group-19/"*
 
 <img src="https://github.com/kasemsasa/305-SOFT-Group-19/blob/a6328842c4df5b35bf2f21b4b34f17b634f2d5d9/docs/assets/images/Screenshot%202024-05-07%20141503.png" alt="Following events detailed" width="300" height="500">
 
