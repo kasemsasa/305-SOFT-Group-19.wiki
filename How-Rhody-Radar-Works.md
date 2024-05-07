@@ -1,3 +1,47 @@
+## Thunkable UI Interaction with Firebase Realtime Database (RTDB):
+
+- **Thunkable UI**: Thunkable is a platform for building mobile apps using a drag-and-drop interface. The UI components, such as buttons, text fields, and screens, are designed using Thunkable.
+- **Firebase Realtime Database (RTDB)**: Firebase RTDB is a cloud-hosted NoSQL database provided by Google. It stores data as JSON and synchronizes data between clients in real-time. Thunkable UI interacts with Firebase RTDB to retrieve and update data dynamically.
+
+### Interaction Flow:
+
+- Thunkable UI components are connected to Firebase RTDB through API calls or Firebase SDK integration.
+- When a user interacts with the Thunkable UI, such as submitting a form or clicking a button, Thunkable sends requests to Firebase RTDB to read or modify data.
+- Firebase RTDB processes these requests and updates the data accordingly, which reflects in real-time on the Thunkable UI.
+
+## GitHub Actions Workflow Python Scraping Script:
+
+- **GitHub Actions Workflow**: GitHub Actions is a CI/CD platform provided by GitHub. It allows automating workflows, such as building, testing, and deploying applications.
+- **Python Scraping Script**: A Python script is developed to scrape data from external sources. In this case, the script retrieves club and event information from the Campus Labs Engage web apps.
+- **Campus Labs Engage Web Apps**: Campus Labs Engage is a platform used by universities and colleges for student engagement. It hosts information about clubs, events, and organizations.
+
+### Firebase RTDB Integration:
+
+- The Python scraping script runs as part of a GitHub Actions workflow.
+- The script periodically (daily, in this case) fetches club and event information from the Campus Labs Engage web apps using web scraping techniques.
+- Once the data is retrieved, the script integrates with Firebase RTDB to store the scraped information.
+- The scraped club and event data is then stored in Firebase RTDB, where it can be accessed and utilized by the mobile app developed using Thunkable.
+
+## Overall Interaction Flow:
+
+### Data Retrieval:
+
+- The GitHub Actions workflow triggers the Python scraping script to fetch club and event data from Campus Labs Engage.
+- The script collects the data and prepares it for storage.
+
+### Data Storage:
+
+- The Python script interacts with Firebase RTDB to store the retrieved club and event information.
+
+### App Integration:
+
+- The mobile app built using Thunkable UI connects to Firebase RTDB to access the stored club and event data.
+- Users interact with the app's UI, which dynamically fetches and displays club and event information from Firebase RTDB.
+
+![image](https://github.com/kasemsasa/305-SOFT-Group-19/blob/e9bd1f0cfd7ef00c3f7cdc91d8e5b9a05803139f/docs/assets/images/Full%20Stack%20Diagram.png)
+
+# How to Use
+
 ## Welcome Screen
 
 - The Welcome Screen serves as the initial landing page, welcoming users to the application.
