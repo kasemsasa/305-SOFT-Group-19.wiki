@@ -12,8 +12,7 @@
 - It features fields for users to input credentials (email and password) for account creation or login.
 - It consists of two main sections: sign up for new users and sign in for existing users.
 - Users can choose to sign up for a new account or sign in to an existing one.
-- **Saving login credentials locally on the device for future use**:
-  - Securely stores user credentials on the device after successful authentication.
+- Securely stores user login credentials on the device after successful authentication.
   
 ## Integration with Firebase for Authentication
 - Firebase Authentication manages user authentication, including account creation, sign-in, and password management.
