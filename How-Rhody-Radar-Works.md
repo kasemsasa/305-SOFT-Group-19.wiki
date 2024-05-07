@@ -62,9 +62,34 @@ Upon clicking a club or organization on the data viewer grid, it opens up a deta
 
 ---
 
+## Following Screen
+
+- This screen displays all the events and organizations that the user is currently following.
+- Users can see a list of followed events showing the title and start time of each event.
+- Additionally, there is a horizontal list of followed organizations with their photos.
+
 <img src="https://github.com/kasemsasa/305-SOFT-Group-19/raw/8c64f5137789a56738ad63bc77f1427533aba0b7/docs/assets/images/Screenshot%202024-05-05%20204339.png" alt="Create Screenshot 2024-05-05 204339.png" width="300" height="500">
 
+### Events Section:
+
+- Clicking on an event brings up a detailed view similar to the one from the upcoming event screen.
+- The detailed view includes comprehensive information about the selected event, such as title, picture, location, in-depth description, and start time.
+- Unlike the upcoming event screen, the detailed view on this screen includes an unfollow button. This button allows users to stop following the event if they no longer wish to receive updates.
+- The detailed view also includes a share button, which enables users to share event information with their friends. The share text includes the event's title, start time, and a link to the event page on our website.
+
+Sample Share Text:
+"Hey! Check out Senior Send-Off Banquet!
+When: 2024-05-14 18:00:00.
+You can go here for more information: [Event Link](https://kasemsasa.github.io/305-SOFT-Group-19/)
+
+Recipients of the message can click on the link to access the event page on our website.
+
 <img src="https://github.com/kasemsasa/305-SOFT-Group-19/blob/a6328842c4df5b35bf2f21b4b34f17b634f2d5d9/docs/assets/images/Screenshot%202024-05-07%20141503.png" alt="Following events detailed" width="300" height="500">
+
+### Organizations Section:
+
+- Clicking on a followed organization reveals a detailed view of upcoming events hosted by that specific organization, if any.
+- If there are no upcoming events, users can still click on any external links to social media or websites associated with the organization to learn more about possible upcoming events.
 
 <img src="https://github.com/kasemsasa/305-SOFT-Group-19/blob/0a7a197b5374a7e8ce4a058674add31a1df1b661/docs/assets/images/Screenshot%202024-05-07%20140920.png" alt="Following org detailed" width="300" height="500">
 
