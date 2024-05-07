@@ -58,11 +58,18 @@ Upon clicking a club or organization on the data viewer grid, it opens up a deta
 
 <img src="https://github.com/kasemsasa/305-SOFT-Group-19/blob/a5232f2469075445cf1324d7776679bb0b710978/docs/assets/images/clubs%20and%20orgs%20detailed%20view%20screenshot.png" alt="clubscreen detailed view" width="300" height="500">
 
+<img src="https://github.com/kasemsasa/305-SOFT-Group-19/raw/8c64f5137789a56738ad63bc77f1427533aba0b7/docs/assets/images/Screenshot%202024-05-05%20205805.png" alt="Screenshot 2024-05-05 205805.png" width="300" height="500">
+
 ---
-
-
-<img src="https://github.com/kasemsasa/305-SOFT-Group-19/raw/8c64f5137789a56738ad63bc77f1427533aba0b7/docs/assets/images/Screenshot%202024-05-05%20203112.png" alt="Create Screenshot 2024-05-05 203112.png" width="300" height="500">
 
 <img src="https://github.com/kasemsasa/305-SOFT-Group-19/raw/8c64f5137789a56738ad63bc77f1427533aba0b7/docs/assets/images/Screenshot%202024-05-05%20204339.png" alt="Create Screenshot 2024-05-05 204339.png" width="300" height="500">
 
-<img src="https://github.com/kasemsasa/305-SOFT-Group-19/raw/8c64f5137789a56738ad63bc77f1427533aba0b7/docs/assets/images/Screenshot%202024-05-05%20205805.png" alt="Screenshot 2024-05-05 205805.png" width="300" height="500">
+<img src="https://github.com/kasemsasa/305-SOFT-Group-19/blob/a6328842c4df5b35bf2f21b4b34f17b634f2d5d9/docs/assets/images/Screenshot%202024-05-07%20141503.png" alt="Following events detailed" width="300" height="500">
+
+<img src="https://github.com/kasemsasa/305-SOFT-Group-19/blob/0a7a197b5374a7e8ce4a058674add31a1df1b661/docs/assets/images/Screenshot%202024-05-07%20140920.png" alt="Following org detailed" width="300" height="500">
+
+---
+
+<img src="https://github.com/kasemsasa/305-SOFT-Group-19/raw/8c64f5137789a56738ad63bc77f1427533aba0b7/docs/assets/images/Screenshot%202024-05-05%20203112.png" alt="Create Screenshot 2024-05-05 203112.png" width="300" height="500">
+
+
