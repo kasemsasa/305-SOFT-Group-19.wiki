@@ -70,7 +70,7 @@ Upon clicking a club or organization on the data viewer grid, it opens up a deta
 
 <img src="https://github.com/kasemsasa/305-SOFT-Group-19/raw/8c64f5137789a56738ad63bc77f1427533aba0b7/docs/assets/images/Screenshot%202024-05-05%20204339.png" alt="Create Screenshot 2024-05-05 204339.png" width="300" height="500">
 
-### Events Section:
+### Events:
 
 - Clicking on an event brings up a detailed view similar to the one from the upcoming event screen.
 - The detailed view includes comprehensive information about the selected event, such as title, picture, location, in-depth description, and start time.
@@ -84,7 +84,7 @@ Recipients of the message can click on the link to access our working Rhody Rada
 
 <img src="https://github.com/kasemsasa/305-SOFT-Group-19/blob/a6328842c4df5b35bf2f21b4b34f17b634f2d5d9/docs/assets/images/Screenshot%202024-05-07%20141503.png" alt="Following events detailed" width="300" height="500">
 
-### Organizations Section:
+### Organizations:
 
 - Clicking on a followed organization reveals a detailed view of upcoming events hosted by that specific organization, if any.
 - If there are no upcoming events, users can still click on any external links to social media or websites associated with the organization to learn more about possible upcoming events.
@@ -92,6 +92,29 @@ Recipients of the message can click on the link to access our working Rhody Rada
 <img src="https://github.com/kasemsasa/305-SOFT-Group-19/blob/0a7a197b5374a7e8ce4a058674add31a1df1b661/docs/assets/images/Screenshot%202024-05-07%20140920.png" alt="Following org detailed" width="300" height="500">
 
 ---
+
+## Setting Screen
+- This screen allows users to review their account details at a glance.
+
+### Account Information:
+
+- The Setting Screen displays account information such as email and password.
+- For security reasons, the password is displayed in a masked format, showing only the first letter followed by asterisks (e.g., "p*****").
+- Users can perform several actions from this screen:
+
+### Action Buttons:
+
+- **Reset Password**: Users can initiate the password reset process by clicking this button. It provides a convenient way to update their password securely.
+- **Sign Out**: Clicking this button logs the user out of their account, providing a quick way to end their session.
+- **Reset Student Events**: This button allows users to reset their student events, effectively deleting all followed events associated with student-related activities.
+- **Reset Orgs**: Similar to resetting student events, this button deletes all followed organizations, clearing the user's list of followed clubs and organizations.
+
+### Navigation:
+
+- Below the action buttons, a navigation bar allows users to navigate back to different feeds:
+  - **Events**: Takes users back to the main event feed screen.
+  - **Clubs**: Navigates users to the club feed screen, where they can explore clubs and organizations.
+  - **Following**: Directs users to the following feed screen, where they can see a list of events and organizations they are currently following.
 
 <img src="https://github.com/kasemsasa/305-SOFT-Group-19/raw/8c64f5137789a56738ad63bc77f1427533aba0b7/docs/assets/images/Screenshot%202024-05-05%20203112.png" alt="Create Screenshot 2024-05-05 203112.png" width="300" height="500">
 
