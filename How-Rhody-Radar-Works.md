@@ -40,6 +40,8 @@
 
 ![image](https://github.com/kasemsasa/305-SOFT-Group-19/blob/e9bd1f0cfd7ef00c3f7cdc91d8e5b9a05803139f/docs/assets/images/Full%20Stack%20Diagram.png)
 
+---
+
 # How to Use
 
 ## Welcome Screen
@@ -50,6 +52,7 @@
 
 <img src="https://github.com/kasemsasa/305-SOFT-Group-19/raw/8c64f5137789a56738ad63bc77f1427533aba0b7/docs/assets/images/Screenshot%202024-04-25%20084907.png" alt="Create Screenshot 2024-04-25 084907.png" width="300" height="500">
 
+---
 
 ## Sign Up/In Screen
 - The Sign Up/In Screen handles user authentication processes.
