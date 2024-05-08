@@ -22,6 +22,85 @@
 - Once the data is retrieved, the script integrates with Firebase RTDB to store the scraped information.
 - The scraped club and event data is then stored in Firebase RTDB, where it can be accessed and utilized by the mobile app developed using Thunkable.
 
+## Script Purpose and Functionality:
+
+The Python scraping script is designed to gather event information from an RSS feed provided by the University of Rhode Island's involved platform (URInvolved) and store it in a Firebase Realtime Database (RTDB). It utilizes web scraping techniques to extract JSON data from individual event pages, processes this data, and then writes it to Firebase RTDB. Additionally, the script tags events with relevant keywords using a Transformer-based model for improved search and categorization.
+
+## Key Code Snippets:
+
+### Function for Fetching RSS Data:
+```python
+def fetch_rss_data():
+    # Parse the RSS feed
+    feed = feedparser.parse("https://urinvolved.uri.edu/events.rss")
+
+    # Prepare response data
+    events = []
+    for item in feed.entries:
+        event = {
+            'link': item.link,
+        }
+        events.append(event)
+
+    return {'events': events}
+```
+
+### Function for Scraping JSON Data:
+```python
+def scrape_json_data(url, index):
+    try:
+        # Make an HTTP GET request to the URL
+        response = requests.get(url)
+        response.raise_for_status()  # Raise an error for invalid responses
+
+        # Parse HTML content
+        html = response.content
+        soup = BeautifulSoup(html, 'html.parser')
+
+        # Find script tags containing JSON data
+        script_tags = soup.find_all('script')
+
+        # Iterate through script tags to find JSON data
+        for script in script_tags:
+            if 'initialAppState' in script.text:
+                # Extract JSON data
+                json_raw = script.text[25:-1]  # Remove unnecessary characters
+                event_info = json.loads(json_raw)
+                write_to_firebase(event_info, index)
+                break
+
+    except Exception as e:
+        print(f"An error occurred while scraping {url}: {e}")
+```
+
+### Function for Writing to Firebase:
+```python
+def write_to_firebase(event_info, index):
+    try:
+        # Check if event info is None
+        if event_info is None:
+            print("Event info is None.")
+            return
+
+        # Reference to 'events' node in Firebase RTDB
+        ref = db.reference('events')  
+
+        # Extract event details from JSON data
+        # (Code snippet here)
+
+        # Create a dictionary with the extracted fields
+        data = {
+            # Data fields here
+        }
+
+        # Push data to Firebase with manual key
+        ref.child(str(index)).set(data)
+
+        print("Data successfully written to Firebase.\n--------------------------------------")
+    except Exception as e:
+        print(f"An error occurred while writing to Firebase: {e}")
+```
+
 ## Overall Interaction Flow:
 
 ### Data Retrieval:
