@@ -122,7 +122,7 @@ Upon clicking a club or organization on the data viewer grid, it opens up a deta
 - Clicking on an event brings up a detailed view similar to the one from the upcoming event screen.
 - The detailed view includes comprehensive information about the selected event, such as title, picture, location, in-depth description, and start time.
 - Unlike the upcoming event screen, the detailed view on this screen includes an unfollow button. This button allows users to stop following the event if they no longer wish to receive updates.
-- The detailed view also includes a share button, which enables users to share event information with their friends. The share text includes the event's title, start time, and a link to the event page on our website.
+- The detailed view also includes a share button, which enables users to share event information with their friends. The share text includes the event's title, start time, and a link to our website web application.
 
 Recipients of the message can click on the link to access our working Rhody Radar web application on our repo page.
 
